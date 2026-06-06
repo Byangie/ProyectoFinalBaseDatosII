@@ -1,0 +1,5 @@
+﻿Cluster,TipoCliente,Frecuencia,Proximidad,ValorMonetario
+0,Clientes Regulares,10.44,654.0,132041.91
+1,Clientes VIP,28.95,511.16,370127.96
+2,Clientes Leales,18.95,627.9,241297.25
+3,Clientes Inactivos,10.0,2554.96,127051.22
